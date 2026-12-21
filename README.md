@@ -1,165 +1,110 @@
-<div align="center">
-
-<!---->
-
-### Independent Builder · AI Explorer · Cyber Architect
-
-<em>✏️ What you built and why it matters.</em>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=chaimaarfaoui-ui&style=flat-square&color=667eea&label=PROFILE+VIEWS)](https://github.com/chaimaarfaoui-ui)
-[![Followers](https://img.shields.io/github/followers/chaimaarfaoui-ui?style=flat-square&color=6477c8&label=FOLLOWERS)](https://github.com/chaimaarfaoui-ui?tab=followers)
-[![Stars](https://img.shields.io/github/stars/chaimaarfaoui-ui?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8b78d6&label=STARS)](https://github.com/chaimaarfaoui-ui?tab=repositories)
-
-<em>✏️ What you built and why it matters.</em>
-
-</div>
-
-## 01 / Identity brief
-
-```text
-ATHENA RAVEN XD
-────────────────────────────────────────────────────────────
-IDENTITY       Independent Builder · AI Explorer
-FOCUS          Android · Web · AI-assisted development
-INTERESTS      Gaming utilities · Creative technology
-APPROACH       Explore → Build → Test → Refine
-PRINCIPLES     Honesty · Curiosity · Accessibility
-STATUS         Learning, building, and sharing in public
-────────────────────────────────────────────────────────────
-```
-
-<em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
----
-
-## 02 / What drives the work
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-### EXPLORE
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-<td width="33%" valign="top">
-
-### BUILD
-
-<em>✏️ What you built and why it matters.</em>
-
-</td>
-<td width="33%" valign="top">
-
-### REFINE
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / Technical interests
+# Chaima Arfaoui
 
 <div align="center">
 
-[![Technology interests](https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,html,css,kotlin,androidstudio,git,github,linux&perline=6)](https://skillicons.dev)
+### Business Intelligence · Data Analytics · Applied AI
 
-</div>
+I’m a third-year Business Intelligence student at **FSEGT, University of Tunis El Manar**. I enjoy turning data into useful explanations, decision-support tools, and practical systems — especially where analytics meets healthcare, research, and everyday business problems.
 
-<sub><em>✏️ The tools you reach for, in a sentence.</em></sub>
-
----
-
-## 04 / Selected project
-
-<table width="100%">
-<tr>
-<td width="65%" valign="top">
-
-### 🪶 [RavenXD Optimizer](https://github.com/chaimaarfaoui-ui?tab=repositories)
-
-<em>✏️ Say this in your own words.</em>
-
-**Project areas**
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-[![RavenXD repository card](https://www.gitskins.com/api/section/projects?username=chaimaarfaoui-ui&theme=github-dark&mode=dark&repos=chaimaarfaoui-ui%2FRavenXD-Optimizer)](https://github.com/chaimaarfaoui-ui?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 / GitHub activity
-
-<div align="center">
-
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chaimaarfaoui-ui"><img height="170" src="https://www.gitskins.com/api/section/stats?username=chaimaarfaoui-ui&theme=github-dark&mode=dark" alt="GitHub account statistics" /></a>
-<img height="170" src="https://www.gitskins.com/api/section/stack?username=chaimaarfaoui-ui&theme=github-dark&mode=dark" alt="Languages detected in public repositories" />
-
-<br/>
-
-[![Contribution streak](https://streak-stats.demolab.com?user=chaimaarfaoui-ui&theme=transparent&hide_border=true&ring=849cff&fire=9aabff&currStreakLabel=9aabff&sideLabels=c7d0ed&dates=8792b5)](https://github.com/chaimaarfaoui-ui)
-
-</div>
-
-<sub><em>✏️ Say this in your own words.</em></sub>
-
----
-
-## 06 / Contribution trail
-
-<div align="center">
-
-[![Contribution activity graph](https://www.gitskins.com/api/section/heatmap?username=chaimaarfaoui-ui&theme=github-dark&mode=dark)](https://github.com/chaimaarfaoui-ui)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=flat&logo=github)](https://github.com/chaimaarfaoui-ui?tab=repositories)
 
 </div>
 
 ---
 
-## 07 / Connect
+## About
 
-<div align="center">
+My work sits at the intersection of **data, business understanding, and applied technology**. I’m particularly interested in projects that go beyond visualizing numbers: building reliable data workflows, evaluating models honestly, explaining results, and designing tools that help people make better decisions.
 
-[![Facebook](https://img.shields.io/badge/Facebook-chaimaarfaoui--ui-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/chaimaarfaoui-ui)
-[![Instagram](https://img.shields.io/badge/Instagram-@athena__raven__xd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/athena_raven_xd)
-[![Threads](https://img.shields.io/badge/Threads-@athena__raven__xd-111111?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@athena_raven_xd)
-[![Telegram](https://img.shields.io/badge/Telegram-chaimaarfaoui--ui-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/chaimaarfaoui-ui)
+- 🎓 Third-year Licence student in Business Intelligence — FSEGT, Tunis
+- 📊 Interested in BI, data analysis, data science, and decision-support systems
+- 🧠 Exploring applications in healthcare, scientific research, and human-centered analytics
+- 🔍 Interested in explainability, evidence quality, and responsible use of AI
+- 🌱 Currently developing my skills through practical, end-to-end projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Athena%20Prime-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-Contact%20Athena-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+## Selected projects
 
-<br/>
+A selection of projects across analytics, applied AI, and workflow automation. Each repository contains its own implementation details, setup instructions, and limitations.
 
-<img src="https://img.shields.io/badge/X-Account%20link%20coming%20soon-202020?style=for-the-badge&logo=x&logoColor=white" alt="X account, link not configured" />
-<img src="https://img.shields.io/badge/WhatsApp-Link%20not%20configured-202020?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp, link not configured" />
+### 🧠 [Interpretable Patient Risk System](https://github.com/chaimaarfaoui-ui/interpretable-patient-risk-system)
+An experimental, human-in-the-loop system for estimating 30-day hospital readmission risk using the UCI Diabetes 130-US Hospitals dataset.
 
-</div>
+- Random Forest modelling, probability calibration, and SHAP explanations
+- Anomaly detection and a review queue for uncertain or high-risk cases
+- Evaluation on a patient-separated held-out test set
+- **Important:** predictive performance is modest; this is a research/learning prototype, not a clinical tool.
+
+### 📚 [SciProof](https://github.com/chaimaarfaoui-ui/sciproof)
+A scientific-literature assistant designed to make answers traceable to their sources.
+
+- Hybrid retrieval, reranking, and claim-level citations
+- Verification checks for unsupported claims, numbers, and citations
+- Evidence comparison and explicit abstention when the corpus is insufficient
+- **Important:** the bundled corpus is synthetic; benchmark results demonstrate software behaviour, not real-world scientific accuracy.
+
+### 💊 [PharmaStock AI](https://github.com/chaimaarfaoui-ui/pharmastock-ai)
+An inventory decision-support platform concept for pharmacies.
+
+- Batch-level inventory, FEFO handling, and expiry-risk monitoring
+- Demand forecasting, shortage indicators, and transparent reorder suggestions
+- BI dashboards, supplier analytics, reports, and scenario simulation
+- **Important:** the included demonstration data is synthetic; recommendations require human review.
+
+### 💱 [FX Watcher](https://github.com/chaimaarfaoui-ui/fx-watcher)
+An automated exchange-rate monitoring workflow for a business with expenses in EUR/USD and revenue in TND.
+
+- Python, PostgreSQL, and n8n automation
+- Scheduled rate collection, budget comparisons, and email alerts
+- Idempotent workflows, health checks, and failure logging
+
+### 📊 [Customer Shopping Behavior Analysis](https://github.com/chaimaarfaoui-ui/customer-shopping-behavior-analysis)
+An end-to-end retail analytics project using Python, SQL, and Power BI.
+
+- Data cleaning and feature engineering
+- SQL analysis of purchasing patterns and customer segments
+- Power BI dashboard and written findings
+
+### ⏳ [Douane Temporelle](https://github.com/chaimaarfaoui-ui/DouaneTemporelle)
+A team-built Android application created for a mobile programming course at FSEGT.
+
+- Java and XML-based Android UI
+- Multi-screen flow, form handling, and interactive animations
+- A retro science-fiction concept built with Farah Boukhatem
 
 ---
 
+## Tools & technologies
+
+**Data & analytics**  
+Python · pandas · scikit-learn · SQL · PostgreSQL · MySQL · Power BI · Excel
+
+**Development**  
+Java · HTML · CSS · JavaScript · Git · GitHub
+
+**Data & AI concepts**  
+ETL · Data cleaning · Data modelling · Exploratory analysis · Machine learning · Model evaluation · Explainability · Data visualization
+
+**Workflow & collaboration**  
+n8n · Jira · Agile / Scrum
+
+---
+
+## How I approach projects
+
+1. **Understand the problem** — identify the people, decisions, and constraints involved.
+2. **Work with the data** — inspect its quality, document assumptions, and build a reproducible workflow.
+3. **Analyse and evaluate** — choose methods that fit the question and report limitations honestly.
+4. **Make the result useful** — communicate findings clearly and build a practical interface or decision-support output when appropriate.
+
+---
+
+## Explore
+
+- **[All repositories](https://github.com/chaimaarfaoui-ui?tab=repositories)** — code, experiments, and coursework
+- **[Contribution activity](https://github.com/chaimaarfaoui-ui?tab=overview&from=2020-01-01&to=2026-12-31)**
+
 <div align="center">
 
-### *Beyond the ordinary. Beyond the visible.*
-
-<sub><em>✏️ Say this in your own words.</em></sub>
+*Curious about data. Interested in the human questions behind it.*
 
 </div>
-
-<p align="center"><sub>chaimaarfaoui-ui · <a href="https://www.gitskins.com/readme-generator?template=community-cyber-architect-907g">Cyber Architect</a> template by <a href="https://www.gitskins.com/creators/AthenaRavenXD">@AthenaRavenXD</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chaimaarfaoui-ui">GitSkins</a></sub></p>
