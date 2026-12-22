@@ -125,12 +125,6 @@ Make findings understandable, explain limitations and turn the useful parts into
 
 ---
 
-## Around the repositories
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=chaimaarfaoui-ui&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=chaimaarfaoui-ui&mode=dark&v=2026-11-11" width="100%" alt="GitHub contribution activity over the last 26 weeks" />
-</picture>
 
 <p align="center">
   <a href="https://github.com/chaimaarfaoui-ui?tab=repositories">All repositories</a>
